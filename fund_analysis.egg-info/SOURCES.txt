@@ -6,4 +6,6 @@ fund_analysis.egg-info/entry_points.txt
 fund_analysis.egg-info/requires.txt
 fund_analysis.egg-info/top_level.txt
 src/__init__.py
+src/parsers/__init__.py
 tests/__init__.py
+tests/test_jsonp.py

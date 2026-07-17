@@ -17,12 +17,15 @@ def load_config(path: Path = DEFAULT_CFG) -> dict:
         return yaml.safe_load(f)
 
 
-def get_conn() -> sqlite3.Connection:
+def get_conn() -> sqlite3.Connection | None:
     cfg = load_config()
     db_path_str = cfg["storage"]["sqlite_path"]
     db_path = Path(db_path_str)
     if not db_path.is_absolute():
         db_path = (HERE / db_path).resolve()
+    if not db_path.exists():
+        print(f"Database not found at {db_path}, skipping export")
+        return None
     conn = sqlite3.connect(str(db_path))
     conn.row_factory = sqlite3.Row
     return conn
@@ -132,6 +135,9 @@ def main() -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
 
     conn = get_conn()
+    if conn is None:
+        return
+
     try:
         stats = export_stats(conn)
         (out_dir / "stats.json").write_text(

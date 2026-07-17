@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>基金分析看板</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+</head>
+<body>
+
+<!-- ─── Header ─────────────────────────────────────────────── -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+      </svg>
+      <span>基金分析看板</span>
+    </div>
+    <nav class="site-nav">
+      <a href="#" class="nav-link active" data-view="dashboard">看板</a>
+      <a href="#" class="nav-link" data-view="browse">基金列表</a>
+      <a href="#" class="nav-link" data-view="compare">对比分析</a>
+      <a href="#" class="nav-link" data-view="detail" id="nav-detail" style="display:none">基金详情</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ─── Main ───────────────────────────────────────────────── -->
+<main class="main-content">
+
+  <!-- ═══ VIEW: Dashboard ═══════════════════════════════════ -->
+  <section id="view-dashboard" class="view active">
+
+    <h1 class="page-title">数据概览</h1>
+
+    <!-- KPI Cards -->
+    <div class="kpi-grid" id="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">基金总数</div>
+        <div class="kpi-value" data-key="total_funds">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">有净值数据</div>
+        <div class="kpi-value" data-key="funds_with_nav">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">净值记录数</div>
+        <div class="kpi-value" data-key="total_nav_records">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">收益率记录</div>
+        <div class="kpi-value" data-key="total_return_records">—</div>
+      </div>
+    </div>
+
+    <!-- Chart Grid -->
+    <div class="chart-grid">
+      <div class="card">
+        <div class="card-title">基金类型分布</div>
+        <div id="chart-type" class="chart-container-sm"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">基金分类分布</div>
+        <div id="chart-category" class="chart-container-sm"></div>
+      </div>
+    </div>
+
+    <!-- Data Overview -->
+    <div class="card">
+      <div class="card-title">数据范围</div>
+      <div class="range-info" id="range-info">
+        <div class="range-item">
+          <span class="range-label">净值日期范围</span>
+          <span class="range-value" data-key-start="nav_date_range.min" data-key-end="nav_date_range.max">—</span>
+        </div>
+        <div class="range-item">
+          <span class="range-label">收益率日期范围</span>
+          <span class="range-value" data-key-start="return_date_range.min" data-key-end="return_date_range.max">—</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ VIEW: Browse ═══════════════════════════════════════ -->
+  <section id="view-browse" class="view">
+
+    <h1 class="page-title">基金列表</h1>
+
+    <!-- Controls -->
+    <div class="controls-bar">
+      <input type="text" class="search-input" id="fund-search" placeholder="搜索基金代码或名称…">
+      <select class="filter-select" id="filter-category">
+        <option value="">全部分类</option>
+        <option value="equity">股票型</option>
+        <option value="mixed">混合型</option>
+        <option value="bond">债券型</option>
+        <option value="money_market">货币型</option>
+      </select>
+      <select class="filter-select" id="filter-type">
+        <option value="">全部类型</option>
+        <option value="股票型">股票型</option>
+        <option value="混合型">混合型</option>
+        <option value="债券型">债券型</option>
+        <option value="货币型">货币型</option>
+      </select>
+    </div>
+
+    <!-- Table -->
+    <div class="table-wrapper">
+      <table class="data-table" id="fund-table">
+        <thead>
+          <tr>
+            <th class="sortable" data-sort="fund_code">基金代码</th>
+            <th class="sortable" data-sort="fund_name">基金名称</th>
+            <th class="sortable" data-sort="fund_type">类型</th>
+            <th class="sortable" data-sort="category">分类</th>
+            <th class="sortable" data-sort="risk_level">风险等级</th>
+            <th>管理公司</th>
+          </tr>
+        </thead>
+        <tbody id="fund-tbody">
+          <tr><td colspan="6" class="loading-cell"><div class="loading"></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination" id="pagination">
+      <button class="btn btn-outline btn-sm" id="page-prev">上一页</button>
+      <span class="page-info" id="page-info">第 1 / 1 页</span>
+      <button class="btn btn-outline btn-sm" id="page-next">下一页</button>
+    </div>
+  </section>
+
+  <!-- ═══ VIEW: Detail ═══════════════════════════════════════ -->
+  <section id="view-detail" class="view">
+
+    <!-- Detail Header -->
+    <div class="detail-header">
+      <div>
+        <h1 class="detail-title" id="detail-title">—</h1>
+        <span class="detail-code" id="detail-code"></span>
+      </div>
+      <button class="btn btn-accent btn-sm" id="btn-compare-add">加入对比</button>
+    </div>
+
+    <!-- Meta Grid -->
+    <div class="detail-meta" id="detail-meta">
+      <div class="detail-meta-item">
+        <span class="meta-label">基金类型</span>
+        <span class="meta-value" data-field="fund_type">—</span>
+      </div>
+      <div class="detail-meta-item">
+        <span class="meta-label">风险等级</span>
+        <span class="meta-value" data-field="risk_level">—</span>
+      </div>
+      <div class="detail-meta-item">
+        <span class="meta-label">净值类型</span>
+        <span class="meta-value" data-field="nav_type">—</span>
+      </div>
+      <div class="detail-meta-item">
+        <span class="meta-label">管理公司</span>
+        <span class="meta-value" data-field="mgmt_company">—</span>
+      </div>
+      <div class="detail-meta-item">
+        <span class="meta-label">分类</span>
+        <span class="meta-value" data-field="category">—</span>
+      </div>
+      <div class="detail-meta-item">
+        <span class="meta-label">状态</span>
+        <span class="meta-value" data-field="status">—</span>
+      </div>
+    </div>
+
+    <!-- NAV Chart -->
+    <div class="card">
+      <div class="card-title">净值走势</div>
+      <div id="chart-nav" class="chart-container"></div>
+    </div>
+
+    <!-- Returns Chart -->
+    <div class="card">
+      <div class="card-title">收益率走势</div>
+      <div id="chart-returns" class="chart-container"></div>
+    </div>
+  </section>
+
+  <!-- ═══ VIEW: Compare ══════════════════════════════════════ -->
+  <section id="view-compare" class="view">
+
+    <h1 class="page-title">对比分析</h1>
+
+    <!-- Compare Selector -->
+    <div class="compare-selector">
+      <div class="compare-search-wrap">
+        <input type="text" class="search-input" id="compare-search" placeholder="搜索基金添加对比…">
+        <div class="suggestions" id="compare-suggestions"></div>
+      </div>
+    </div>
+
+    <!-- Compare Tags -->
+    <div class="compare-tags" id="compare-tags">
+      <span class="empty-tags">点击上方搜索添加基金进行对比</span>
+    </div>
+
+    <!-- Compare Chart -->
+    <div class="card">
+      <div class="card-title">收益率对比</div>
+      <div id="chart-compare" class="chart-container"></div>
+    </div>
+
+    <!-- Compare Table -->
+    <div class="card">
+      <div class="card-title">基本信息对比</div>
+      <div id="compare-table" class="compare-table">
+        <div class="empty-state">请添加两只或以上基金进行对比</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ─── Footer ─────────────────────────────────────────────── -->
+<footer class="site-footer">
+  <span>基金分析看板 &middot; 数据来源: 新浪财经 / 天天基金</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

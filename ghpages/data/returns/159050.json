@@ -1,0 +1,50 @@
+{
+  "fund_code": "159050",
+  "records": [
+    {
+      "nav_date": "2026-07-06",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-07",
+      "return_pct": 5.2285,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-08",
+      "return_pct": 7.8035,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-09",
+      "return_pct": 15.2776,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-10",
+      "return_pct": 13.6733,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-13",
+      "return_pct": 12.9618,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-14",
+      "return_pct": 20.4521,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-15",
+      "return_pct": 20.5949,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-16",
+      "return_pct": 20.9599,
+      "source": "sina_nav"
+    }
+  ]
+}

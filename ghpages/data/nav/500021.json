@@ -1,0 +1,93 @@
+{
+  "fund_code": "500021",
+  "records": [
+    {
+      "nav_date": "2007-02-02",
+      "nav_type": "unit",
+      "unit_nav": 1.9989,
+      "accumulated_nav": 1.8849,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-02-09",
+      "nav_type": "unit",
+      "unit_nav": 2.017,
+      "accumulated_nav": 1.903,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-02-16",
+      "nav_type": "unit",
+      "unit_nav": 2.1941,
+      "accumulated_nav": 2.0801,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-03-02",
+      "nav_type": "unit",
+      "unit_nav": 2.0328,
+      "accumulated_nav": 1.9188,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-03-09",
+      "nav_type": "unit",
+      "unit_nav": 2.1007,
+      "accumulated_nav": 1.9867,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-03-16",
+      "nav_type": "unit",
+      "unit_nav": 2.1039,
+      "accumulated_nav": 1.9899,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-03-23",
+      "nav_type": "unit",
+      "unit_nav": 2.1376,
+      "accumulated_nav": 2.0236,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-03-30",
+      "nav_type": "unit",
+      "unit_nav": 2.1702,
+      "accumulated_nav": 2.0562,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-04-06",
+      "nav_type": "unit",
+      "unit_nav": 2.2626,
+      "accumulated_nav": 1.4686,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-04-10",
+      "nav_type": "unit",
+      "unit_nav": 2.2858,
+      "accumulated_nav": 1.4918,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2007-04-10",
+      "nav_type": "unit",
+      "unit_nav": 1.4918,
+      "accumulated_nav": 2.2858,
+      "income_per_10k": null,
+      "annualized_7d": null
+    }
+  ]
+}

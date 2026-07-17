@@ -1,0 +1,50 @@
+{
+  "fund_code": "050023",
+  "records": [
+    {
+      "nav_date": "2026-07-06",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-07",
+      "return_pct": -0.0857,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-08",
+      "return_pct": 0.2627,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-09",
+      "return_pct": 0.6764,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-10",
+      "return_pct": 0.3203,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-13",
+      "return_pct": 0.0048,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-14",
+      "return_pct": 0.6426,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-15",
+      "return_pct": 0.1623,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-16",
+      "return_pct": -0.6626,
+      "source": "sina_nav"
+    }
+  ]
+}

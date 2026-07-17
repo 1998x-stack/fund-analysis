@@ -1,0 +1,93 @@
+{
+  "fund_code": "000087",
+  "records": [
+    {
+      "nav_date": "2022-05-31",
+      "nav_type": "unit",
+      "unit_nav": 1.0228,
+      "accumulated_nav": 1.0228,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-01",
+      "nav_type": "unit",
+      "unit_nav": 1.0221,
+      "accumulated_nav": 1.0221,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-02",
+      "nav_type": "unit",
+      "unit_nav": 1.0217,
+      "accumulated_nav": 1.0217,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-06",
+      "nav_type": "unit",
+      "unit_nav": 1.0207,
+      "accumulated_nav": 1.0207,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-07",
+      "nav_type": "unit",
+      "unit_nav": 1.0211,
+      "accumulated_nav": 1.0211,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-08",
+      "nav_type": "unit",
+      "unit_nav": 1.0211,
+      "accumulated_nav": 1.0211,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-09",
+      "nav_type": "unit",
+      "unit_nav": 1.0218,
+      "accumulated_nav": 1.0218,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-10",
+      "nav_type": "unit",
+      "unit_nav": 1.0221,
+      "accumulated_nav": 1.0221,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-13",
+      "nav_type": "unit",
+      "unit_nav": 1.0214,
+      "accumulated_nav": 1.0214,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-14",
+      "nav_type": "unit",
+      "unit_nav": 1.0211,
+      "accumulated_nav": 1.0211,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2022-06-14",
+      "nav_type": "unit",
+      "unit_nav": 1.0211,
+      "accumulated_nav": 1.0211,
+      "income_per_10k": null,
+      "annualized_7d": null
+    }
+  ]
+}

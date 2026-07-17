@@ -1,0 +1,50 @@
+{
+  "fund_code": "580001",
+  "records": [
+    {
+      "nav_date": "2026-07-06",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-07",
+      "return_pct": 1.0973,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-08",
+      "return_pct": 1.2114,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-09",
+      "return_pct": 1.4901,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-10",
+      "return_pct": -1.2749,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-13",
+      "return_pct": 1.4527,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-14",
+      "return_pct": 3.0845,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-15",
+      "return_pct": 0.9514,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-16",
+      "return_pct": 2.0775,
+      "source": "sina_nav"
+    }
+  ]
+}

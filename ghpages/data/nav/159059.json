@@ -1,0 +1,29 @@
+{
+  "fund_code": "159059",
+  "records": [
+    {
+      "nav_date": "2026-07-10",
+      "nav_type": "unit",
+      "unit_nav": 1.0,
+      "accumulated_nav": 1.0,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2026-07-13",
+      "nav_type": "unit",
+      "unit_nav": 0.9994,
+      "accumulated_nav": 0.9994,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2026-07-13",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.9994,
+      "annualized_7d": 0.9994
+    }
+  ]
+}

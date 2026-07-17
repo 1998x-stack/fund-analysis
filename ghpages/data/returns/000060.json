@@ -1,0 +1,50 @@
+{
+  "fund_code": "000060",
+  "records": [
+    {
+      "nav_date": "2017-03-16",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-03-17",
+      "return_pct": -0.3215,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-03-20",
+      "return_pct": 0.2155,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-03-21",
+      "return_pct": 0.2155,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-03-22",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-03-23",
+      "return_pct": 0.2155,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-03-24",
+      "return_pct": 0.1076,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-03-27",
+      "return_pct": -0.3215,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-03-28",
+      "return_pct": -0.1074,
+      "source": "sina_nav"
+    }
+  ]
+}

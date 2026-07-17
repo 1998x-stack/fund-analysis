@@ -1,0 +1,93 @@
+{
+  "fund_code": "150096",
+  "records": [
+    {
+      "nav_date": "2017-06-15",
+      "nav_type": "unit",
+      "unit_nav": 1.3,
+      "accumulated_nav": 1.023,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-16",
+      "nav_type": "unit",
+      "unit_nav": 1.3,
+      "accumulated_nav": 1.023,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-19",
+      "nav_type": "unit",
+      "unit_nav": 1.3,
+      "accumulated_nav": 1.023,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-20",
+      "nav_type": "unit",
+      "unit_nav": 1.3,
+      "accumulated_nav": 1.023,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-21",
+      "nav_type": "unit",
+      "unit_nav": 1.301,
+      "accumulated_nav": 1.024,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-22",
+      "nav_type": "unit",
+      "unit_nav": 1.301,
+      "accumulated_nav": 1.024,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-23",
+      "nav_type": "unit",
+      "unit_nav": 1.301,
+      "accumulated_nav": 1.024,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-26",
+      "nav_type": "unit",
+      "unit_nav": 1.301,
+      "accumulated_nav": 1.024,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-27",
+      "nav_type": "unit",
+      "unit_nav": 1.301,
+      "accumulated_nav": 1.024,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-28",
+      "nav_type": "unit",
+      "unit_nav": 1.302,
+      "accumulated_nav": 1.025,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-06-28",
+      "nav_type": "unit",
+      "unit_nav": 1.025,
+      "accumulated_nav": 1.302,
+      "income_per_10k": null,
+      "annualized_7d": null
+    }
+  ]
+}

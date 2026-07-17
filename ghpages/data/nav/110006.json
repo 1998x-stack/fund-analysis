@@ -1,0 +1,93 @@
+{
+  "fund_code": "110006",
+  "records": [
+    {
+      "nav_date": "2026-07-06",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.1274,
+      "annualized_7d": 1.002
+    },
+    {
+      "nav_date": "2026-07-07",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.4105,
+      "annualized_7d": 1.02
+    },
+    {
+      "nav_date": "2026-07-08",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.2671,
+      "annualized_7d": 1.007
+    },
+    {
+      "nav_date": "2026-07-09",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.2038,
+      "annualized_7d": 0.965
+    },
+    {
+      "nav_date": "2026-07-10",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.3233,
+      "annualized_7d": 0.989
+    },
+    {
+      "nav_date": "2026-07-12",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.5314,
+      "annualized_7d": 0.976
+    },
+    {
+      "nav_date": "2026-07-13",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.1689,
+      "annualized_7d": 0.998
+    },
+    {
+      "nav_date": "2026-07-14",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.2159,
+      "annualized_7d": 0.896
+    },
+    {
+      "nav_date": "2026-07-15",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.2678,
+      "annualized_7d": 0.896
+    },
+    {
+      "nav_date": "2026-07-16",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.2526,
+      "annualized_7d": 0.922
+    },
+    {
+      "nav_date": "2026-07-16",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.2526,
+      "annualized_7d": 0.922
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "fund_code": "500025",
+  "records": [
+    {
+      "nav_date": "2008-09-05",
+      "nav_type": "unit",
+      "unit_nav": 2.4421,
+      "accumulated_nav": 1.1776,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-09-12",
+      "nav_type": "unit",
+      "unit_nav": 2.4034,
+      "accumulated_nav": 1.1389,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-09-19",
+      "nav_type": "unit",
+      "unit_nav": 2.4334,
+      "accumulated_nav": 1.1689,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-09-26",
+      "nav_type": "unit",
+      "unit_nav": 2.4504,
+      "accumulated_nav": 1.1859,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-10-10",
+      "nav_type": "unit",
+      "unit_nav": 2.3639,
+      "accumulated_nav": 1.0994,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-10-17",
+      "nav_type": "unit",
+      "unit_nav": 2.3313,
+      "accumulated_nav": 1.0668,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-10-24",
+      "nav_type": "unit",
+      "unit_nav": 2.3392,
+      "accumulated_nav": 1.0747,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-10-31",
+      "nav_type": "unit",
+      "unit_nav": 2.3036,
+      "accumulated_nav": 1.0391,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-11-07",
+      "nav_type": "unit",
+      "unit_nav": 2.3088,
+      "accumulated_nav": 1.0443,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-11-14",
+      "nav_type": "unit",
+      "unit_nav": 2.3666,
+      "accumulated_nav": 1.0821,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2008-11-14",
+      "nav_type": "unit",
+      "unit_nav": 1.0821,
+      "accumulated_nav": 2.3666,
+      "income_per_10k": null,
+      "annualized_7d": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "cat": "equity",
+    "ft": "股票型",
+    "cnt": 205
+  },
+  {
+    "cat": "bond",
+    "ft": "债券型",
+    "cnt": 124
+  },
+  {
+    "cat": "mixed",
+    "ft": "混合型",
+    "cnt": 109
+  },
+  {
+    "cat": "money_market",
+    "ft": "货币型",
+    "cnt": 20
+  },
+  {
+    "cat": "unknown",
+    "ft": "未知",
+    "cnt": 3
+  }
+]

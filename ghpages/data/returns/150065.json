@@ -1,0 +1,50 @@
+{
+  "fund_code": "150065",
+  "records": [
+    {
+      "nav_date": "2020-08-06",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2020-08-07",
+      "return_pct": 0.0507,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2020-08-10",
+      "return_pct": 0.2031,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2020-08-11",
+      "return_pct": 0.2541,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2020-08-12",
+      "return_pct": 0.4582,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2020-08-13",
+      "return_pct": 0.6633,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2020-08-14",
+      "return_pct": 0.6633,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2020-08-17",
+      "return_pct": 0.5094,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2020-08-18",
+      "return_pct": 0.2031,
+      "source": "sina_nav"
+    }
+  ]
+}

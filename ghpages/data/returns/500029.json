@@ -1,0 +1,50 @@
+{
+  "fund_code": "500029",
+  "records": [
+    {
+      "nav_date": "2007-10-26",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2007-11-02",
+      "return_pct": 3.1197,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2007-11-09",
+      "return_pct": 3.2173,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2007-11-16",
+      "return_pct": 6.1834,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2007-11-23",
+      "return_pct": 6.3742,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2007-11-30",
+      "return_pct": 7.137,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2007-12-07",
+      "return_pct": 8.9402,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2007-12-14",
+      "return_pct": 4.9589,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2007-12-17",
+      "return_pct": 3.5919,
+      "source": "sina_nav"
+    }
+  ]
+}

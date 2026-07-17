@@ -1,0 +1,50 @@
+{
+  "fund_code": "020029",
+  "records": [
+    {
+      "nav_date": "2017-09-28",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-09-29",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-10-09",
+      "return_pct": -0.0943,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-10-10",
+      "return_pct": -0.0943,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-10-11",
+      "return_pct": -0.0943,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-10-12",
+      "return_pct": -0.0943,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-10-13",
+      "return_pct": -0.0943,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-10-16",
+      "return_pct": -0.0943,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2017-10-17",
+      "return_pct": -0.0943,
+      "source": "sina_nav"
+    }
+  ]
+}

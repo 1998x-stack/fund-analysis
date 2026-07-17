@@ -1,0 +1,50 @@
+{
+  "fund_code": "500001",
+  "records": [
+    {
+      "nav_date": "2012-10-26",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2012-11-02",
+      "return_pct": 0.0025,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2012-11-09",
+      "return_pct": -0.0025,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2012-11-16",
+      "return_pct": -0.0051,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2012-11-23",
+      "return_pct": -0.0127,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2012-11-30",
+      "return_pct": -0.0177,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2012-12-07",
+      "return_pct": -0.0228,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2012-12-14",
+      "return_pct": -0.0279,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2012-12-21",
+      "return_pct": -0.0304,
+      "source": "sina_nav"
+    }
+  ]
+}

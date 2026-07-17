@@ -1,0 +1,50 @@
+{
+  "fund_code": "010006",
+  "records": [
+    {
+      "nav_date": "2025-11-17",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2025-11-18",
+      "return_pct": 0.0093,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2025-11-19",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2025-11-20",
+      "return_pct": -0.0278,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2025-11-21",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2025-11-24",
+      "return_pct": 0.1113,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2025-11-25",
+      "return_pct": 0.0742,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2025-11-26",
+      "return_pct": 0.0556,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2025-11-27",
+      "return_pct": 0.0556,
+      "source": "sina_nav"
+    }
+  ]
+}

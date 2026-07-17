@@ -1,0 +1,93 @@
+{
+  "fund_code": "500003",
+  "records": [
+    {
+      "nav_date": "2013-03-15",
+      "nav_type": "unit",
+      "unit_nav": 4.9529,
+      "accumulated_nav": 1.0209,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-03-22",
+      "nav_type": "unit",
+      "unit_nav": 4.9683,
+      "accumulated_nav": 1.0363,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-03-29",
+      "nav_type": "unit",
+      "unit_nav": 4.9583,
+      "accumulated_nav": 1.0263,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-04-03",
+      "nav_type": "unit",
+      "unit_nav": 4.9417,
+      "accumulated_nav": 1.0097,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-04-12",
+      "nav_type": "unit",
+      "unit_nav": 4.9433,
+      "accumulated_nav": 1.0113,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-04-19",
+      "nav_type": "unit",
+      "unit_nav": 4.9622,
+      "accumulated_nav": 1.0302,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-04-26",
+      "nav_type": "unit",
+      "unit_nav": 4.9506,
+      "accumulated_nav": 1.0186,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-05-03",
+      "nav_type": "unit",
+      "unit_nav": 4.9627,
+      "accumulated_nav": 1.0307,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-05-10",
+      "nav_type": "unit",
+      "unit_nav": 4.9627,
+      "accumulated_nav": 1.0307,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-05-17",
+      "nav_type": "unit",
+      "unit_nav": 4.9746,
+      "accumulated_nav": 1.0426,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2013-05-17",
+      "nav_type": "unit",
+      "unit_nav": 1.0426,
+      "accumulated_nav": 4.9746,
+      "income_per_10k": null,
+      "annualized_7d": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "fund_code": "020045",
+  "records": [
+    {
+      "nav_date": "2026-07-16",
+      "nav_type": "unit",
+      "unit_nav": 1.0266,
+      "accumulated_nav": 1.0563,
+      "income_per_10k": null,
+      "annualized_7d": null
+    }
+  ]
+}

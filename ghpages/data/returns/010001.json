@@ -1,0 +1,50 @@
+{
+  "fund_code": "010001",
+  "records": [
+    {
+      "nav_date": "2023-05-12",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2023-05-15",
+      "return_pct": 1.1161,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2023-05-16",
+      "return_pct": -0.0279,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2023-05-17",
+      "return_pct": 0.2662,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2023-05-18",
+      "return_pct": 0.3365,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2023-05-19",
+      "return_pct": 0.6894,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2023-05-22",
+      "return_pct": -0.1535,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2023-05-23",
+      "return_pct": -1.0918,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2023-06-19",
+      "return_pct": 0.3365,
+      "source": "sina_nav"
+    }
+  ]
+}

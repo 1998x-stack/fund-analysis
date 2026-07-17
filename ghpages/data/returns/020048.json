@@ -1,0 +1,50 @@
+{
+  "fund_code": "020048",
+  "records": [
+    {
+      "nav_date": "2026-01-07",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-01-08",
+      "return_pct": 0.0096,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-01-09",
+      "return_pct": -0.0193,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-01-12",
+      "return_pct": -0.0289,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-01-13",
+      "return_pct": -0.0385,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-01-14",
+      "return_pct": -0.0481,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-01-16",
+      "return_pct": -0.0577,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-01-23",
+      "return_pct": -0.0577,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-01-30",
+      "return_pct": -0.0577,
+      "source": "sina_nav"
+    }
+  ]
+}

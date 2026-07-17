@@ -1,0 +1,50 @@
+{
+  "fund_code": "150041",
+  "records": [
+    {
+      "nav_date": "2014-05-13",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2014-05-14",
+      "return_pct": -0.0742,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2014-05-15",
+      "return_pct": -0.1483,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2014-05-16",
+      "return_pct": -0.1483,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2014-05-19",
+      "return_pct": -0.2222,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2014-05-20",
+      "return_pct": -0.2961,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2014-05-21",
+      "return_pct": -0.3698,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2014-05-22",
+      "return_pct": -0.4435,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2014-05-23",
+      "return_pct": -0.2961,
+      "source": "sina_nav"
+    }
+  ]
+}

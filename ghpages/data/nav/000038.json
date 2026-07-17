@@ -1,0 +1,93 @@
+{
+  "fund_code": "000038",
+  "records": [
+    {
+      "nav_date": "2020-04-10",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.7637,
+      "annualized_7d": 6.069
+    },
+    {
+      "nav_date": "2020-04-12",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 1.1518,
+      "annualized_7d": 6.002
+    },
+    {
+      "nav_date": "2020-04-13",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 1.36,
+      "annualized_7d": 6.383
+    },
+    {
+      "nav_date": "2020-04-14",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.8796,
+      "annualized_7d": 6.362
+    },
+    {
+      "nav_date": "2020-04-15",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.9745,
+      "annualized_7d": 6.456
+    },
+    {
+      "nav_date": "2020-04-16",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.7272,
+      "annualized_7d": 3.054
+    },
+    {
+      "nav_date": "2020-04-17",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 1.2168,
+      "annualized_7d": 3.29
+    },
+    {
+      "nav_date": "2020-04-19",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 1.1138,
+      "annualized_7d": 3.27
+    },
+    {
+      "nav_date": "2020-04-20",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.7913,
+      "annualized_7d": 2.974
+    },
+    {
+      "nav_date": "2020-04-21",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.5928,
+      "annualized_7d": 2.824
+    },
+    {
+      "nav_date": "2020-04-21",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.5928,
+      "annualized_7d": 2.824
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "fund_code": "010047",
+  "records": [
+    {
+      "nav_date": "2023-08-25",
+      "nav_type": "unit",
+      "unit_nav": 0.9455,
+      "accumulated_nav": 0.9455,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-08-28",
+      "nav_type": "unit",
+      "unit_nav": 0.9465,
+      "accumulated_nav": 0.9465,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-08-29",
+      "nav_type": "unit",
+      "unit_nav": 0.9587,
+      "accumulated_nav": 0.9587,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-08-30",
+      "nav_type": "unit",
+      "unit_nav": 0.9623,
+      "accumulated_nav": 0.9623,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-08-31",
+      "nav_type": "unit",
+      "unit_nav": 0.9616,
+      "accumulated_nav": 0.9616,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-09-01",
+      "nav_type": "unit",
+      "unit_nav": 0.9637,
+      "accumulated_nav": 0.9637,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-09-04",
+      "nav_type": "unit",
+      "unit_nav": 0.9682,
+      "accumulated_nav": 0.9682,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-09-05",
+      "nav_type": "unit",
+      "unit_nav": 0.9649,
+      "accumulated_nav": 0.9649,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-09-06",
+      "nav_type": "unit",
+      "unit_nav": 0.967,
+      "accumulated_nav": 0.967,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-09-07",
+      "nav_type": "unit",
+      "unit_nav": 0.9615,
+      "accumulated_nav": 0.9615,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2023-09-07",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.9615,
+      "annualized_7d": 0.9615
+    }
+  ]
+}

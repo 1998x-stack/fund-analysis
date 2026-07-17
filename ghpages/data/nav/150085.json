@@ -1,0 +1,93 @@
+{
+  "fund_code": "150085",
+  "records": [
+    {
+      "nav_date": "2017-04-24",
+      "nav_type": "unit",
+      "unit_nav": 1.3082,
+      "accumulated_nav": 1.0481,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-04-25",
+      "nav_type": "unit",
+      "unit_nav": 1.3083,
+      "accumulated_nav": 1.0482,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-04-26",
+      "nav_type": "unit",
+      "unit_nav": 1.3085,
+      "accumulated_nav": 1.0484,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-04-27",
+      "nav_type": "unit",
+      "unit_nav": 1.3086,
+      "accumulated_nav": 1.0485,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-04-28",
+      "nav_type": "unit",
+      "unit_nav": 1.3087,
+      "accumulated_nav": 1.0486,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-05-02",
+      "nav_type": "unit",
+      "unit_nav": 1.3093,
+      "accumulated_nav": 1.0492,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-05-03",
+      "nav_type": "unit",
+      "unit_nav": 1.3094,
+      "accumulated_nav": 1.0493,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-05-04",
+      "nav_type": "unit",
+      "unit_nav": 1.3095,
+      "accumulated_nav": 1.0494,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-05-05",
+      "nav_type": "unit",
+      "unit_nav": 1.3097,
+      "accumulated_nav": 1.0496,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-05-08",
+      "nav_type": "unit",
+      "unit_nav": 1.3101,
+      "accumulated_nav": 1.05,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2017-05-08",
+      "nav_type": "unit",
+      "unit_nav": 1.05,
+      "accumulated_nav": 1.3101,
+      "income_per_10k": null,
+      "annualized_7d": null
+    }
+  ]
+}

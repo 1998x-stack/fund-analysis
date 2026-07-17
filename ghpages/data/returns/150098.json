@@ -1,0 +1,50 @@
+{
+  "fund_code": "150098",
+  "records": [
+    {
+      "nav_date": "2015-05-11",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2015-05-12",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2015-05-13",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2015-05-14",
+      "return_pct": -0.0834,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2015-05-15",
+      "return_pct": -0.0834,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2015-05-18",
+      "return_pct": -0.0834,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2015-05-19",
+      "return_pct": -0.0834,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2015-05-20",
+      "return_pct": -0.1667,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2015-05-21",
+      "return_pct": -0.1667,
+      "source": "sina_nav"
+    }
+  ]
+}

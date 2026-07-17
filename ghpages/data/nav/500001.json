@@ -1,0 +1,93 @@
+{
+  "fund_code": "500001",
+  "records": [
+    {
+      "nav_date": "2012-10-19",
+      "nav_type": "unit",
+      "unit_nav": 3.9457,
+      "accumulated_nav": 0.9137,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-10-26",
+      "nav_type": "unit",
+      "unit_nav": 3.9456,
+      "accumulated_nav": 0.9136,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-11-02",
+      "nav_type": "unit",
+      "unit_nav": 3.9458,
+      "accumulated_nav": 0.9138,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-11-09",
+      "nav_type": "unit",
+      "unit_nav": 3.9459,
+      "accumulated_nav": 0.9139,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-11-16",
+      "nav_type": "unit",
+      "unit_nav": 3.9462,
+      "accumulated_nav": 0.9142,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-11-23",
+      "nav_type": "unit",
+      "unit_nav": 3.9464,
+      "accumulated_nav": 0.9144,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-11-30",
+      "nav_type": "unit",
+      "unit_nav": 3.9466,
+      "accumulated_nav": 0.9146,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-12-07",
+      "nav_type": "unit",
+      "unit_nav": 3.9468,
+      "accumulated_nav": 0.9148,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-12-14",
+      "nav_type": "unit",
+      "unit_nav": 3.9469,
+      "accumulated_nav": 0.9149,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-12-21",
+      "nav_type": "unit",
+      "unit_nav": 3.9471,
+      "accumulated_nav": 0.9151,
+      "income_per_10k": null,
+      "annualized_7d": null
+    },
+    {
+      "nav_date": "2012-12-21",
+      "nav_type": "money_market",
+      "unit_nav": null,
+      "accumulated_nav": null,
+      "income_per_10k": 0.9151,
+      "annualized_7d": 3.9471
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "fund_code": "159072",
+  "records": [
+    {
+      "nav_date": "2026-07-10",
+      "return_pct": 0.0,
+      "source": "sina_nav"
+    },
+    {
+      "nav_date": "2026-07-16",
+      "return_pct": -0.03,
+      "source": "sina_nav"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+crawler:
+  concurrency: 3
+  timeout_seconds: 20
+  max_retries: 4
+  min_interval: 0.3
+  max_interval: 1.2
+
+scheduler:
+  fund_master_interval: daily
+  nav_interval: "trading_day_20:00"
+  nav_catchup: "next_day_08:00"
+  holdings_interval: weekly
+  profile_interval: weekly
+
+storage:
+  sqlite_path: "data/fund_data.db"
+  json_root: "data"

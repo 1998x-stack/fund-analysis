@@ -19,7 +19,11 @@ _ENDPOINTS = {
 
 
 class OpenAPIAdapter(BaseAdapter):
-    """Fetches and stores fund data from Sina's legacy OpenAPI endpoints."""
+    """Fetches and stores fund data from Sina's legacy OpenAPI endpoints.
+
+    Each endpoint is independent — exceptions are caught per-endpoint
+    so one failing endpoint doesn't block the others.
+    """
 
     async def fetch_and_store(
         self,
@@ -37,12 +41,12 @@ class OpenAPIAdapter(BaseAdapter):
                 raw_body = await self._client.get_text(url, params=params)
 
                 store.save_raw({
-                    "request_key": f"{code}_openapi_{name}",
                     "fund_code": code,
-                    "endpoint_name": f"openapi_{name}",
-                    "request_url": url,
+                    "endpoint": f"openapi_{name}",
+                    "source": "sina_openapi",
+                    "url": url,
                     "http_status": 200,
-                    "content_type": "text/plain",
+                    "page": extra_params.get("page", 1),
                     "response_body": raw_body,
                 })
 
@@ -50,9 +54,12 @@ class OpenAPIAdapter(BaseAdapter):
 
                 if name == "profile":
                     profile = parse_openapi_profile(data)
-                    profile["source"] = "sina_openapi"
-                    store.upsert_master([profile])
-                    writer.write_master(f"{code}_openapi_profile", profile)
+                    store.upsert_basic({
+                        "fund_code": code,
+                        "fund_name": profile.get("fund_name"),
+                        "fund_type": profile.get("fund_type"),
+                        "risk_level": profile.get("risk_level"),
+                    })
                     results["profile"] = profile
 
                 elif name == "nav":
@@ -61,7 +68,6 @@ class OpenAPIAdapter(BaseAdapter):
                         rec["fund_code"] = code
                         rec["source"] = "sina_openapi"
                     store.upsert_nav(nav_records)
-                    writer.write_nav(f"{code}_openapi", nav_records)
                     results["nav"] = nav_records
 
                 else:

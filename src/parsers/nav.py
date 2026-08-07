@@ -5,81 +5,114 @@ from typing import Any
 
 from bs4 import BeautifulSoup
 
-DATE_PATTERN = re.compile(r"\d{4}-\d{2}-\d{2}")
+NAV_LINE_PATTERN = re.compile(
+    r"(\d{4}-\d{2}-\d{2})[\s\xa0]+([\d.]+)[\s\xa0]+([\d.]+)"
+)
 
 
-def parse_nav_page(html: str) -> list[dict[str, Any]]:
-    """Parse historical NAV page HTML into a list of NAV records.
+def parse_nav_page(html: str, fund_type: str | None = None) -> list[dict[str, Any]]:
+    """Parse historical NAV page HTML into NAV records.
 
-    Handles both regular funds (unit_nav, accumulated_nav, daily_growth_rate)
-    and money-market funds (income_per_10000, seven_day_annualized).
+    Parameters:
+        html: Full page HTML.
+        fund_type: If '货币型', treats second/third columns as
+                   income_per_10k and annualized_7d instead of unit/accumulated.
+
+    Returns list of dicts with keys: nav_date, unit_nav, accumulated_nav
+    (or income_per_10k, annualized_7d for money market funds).
     """
     soup = BeautifulSoup(html, "lxml")
     records: list[dict[str, Any]] = []
 
-    # Try table-based layout first
+    # Detect money market from the page header text
+    is_money_market = False
+    if fund_type == "货币型":
+        is_money_market = True
+    else:
+        # Auto-detect: look for money market indicators in the raw HTML
+        page_text = soup.get_text(" ", strip=True)
+        if "万份收益" in page_text or "七日年化" in page_text:
+            is_money_market = True
+
+    msg = soup.find("div", class_="msg")
+    if msg:
+        raw_html = str(msg)
+        br_split = re.split(r"<br\s*/?>", raw_html)
+
+        for line in br_split:
+            line_soup = BeautifulSoup(line, "lxml")
+            line_text = line_soup.get_text(" ", strip=True)
+            line_text = line_text.replace("\xa0", " ").strip()
+
+            m = NAV_LINE_PATTERN.match(line_text)
+            if m:
+                records.append(
+                    _make_money_market_record(m) if is_money_market
+                    else _make_unit_record(m)
+                )
+
+        if records:
+            return records
+
     table = soup.find("table")
     if table:
-        for row in table.find_all("tr")[1:]:  # skip header
+        for row in table.find_all("tr")[1:]:
             cells = row.find_all(["td", "th"])
-            record = _parse_nav_row([c.get_text(strip=True) for c in cells])
+            record = _parse_nav_row(
+                [c.get_text(strip=True) for c in cells], is_money_market
+            )
             if record:
                 records.append(record)
         return records
 
-    # Fallback: list-based layout with date + value pairs
-    text_blocks = soup.get_text("\n", strip=True).split("\n")
-    i = 0
-    while i < len(text_blocks) - 1:
-        if DATE_PATTERN.match(text_blocks[i]):
-            record = _parse_nav_pair(text_blocks[i], text_blocks[i + 1 : i + 4])
-            if record:
-                records.append(record)
-        i += 1
+    text = soup.get_text(" ", strip=True)
+    for m in NAV_LINE_PATTERN.finditer(text):
+        records.append(
+            _make_money_market_record(m) if is_money_market
+            else _make_unit_record(m)
+        )
 
     return records
 
 
-def _parse_nav_row(cells: list[str]) -> dict[str, Any] | None:
+def _make_unit_record(m: re.Match) -> dict[str, Any]:
+    return {
+        "nav_date": m.group(1),
+        "unit_nav": _parse_num(m.group(2)),
+        "accumulated_nav": _parse_num(m.group(3)),
+    }
+
+
+def _make_money_market_record(m: re.Match) -> dict[str, Any]:
+    return {
+        "nav_date": m.group(1),
+        "income_per_10k": _parse_num(m.group(2)),
+        "annualized_7d": _parse_num(m.group(3)),
+    }
+
+
+def _parse_nav_row(cells: list[str], is_money_market: bool) -> dict[str, Any] | None:
     if len(cells) < 2:
         return None
     date = cells[0]
-    if not DATE_PATTERN.match(date):
+    if not re.match(r"\d{4}-\d{2}-\d{2}", date):
         return None
 
     record: dict[str, Any] = {"nav_date": date}
 
-    # Money-market: look for 万份收益 or 七日年化
-    if "万份" in cells[1] or "七日" in cells[1]:
-        # The cells may be label-value pairs
-        for j in range(1, len(cells) - 1):
-            if "万份收益" in cells[j]:
-                record["income_per_10000"] = _parse_num(cells[j + 1])
-            elif "七日年化" in cells[j]:
-                record["seven_day_annualized"] = _parse_num(cells[j + 1])
-        return record
-
-    # Regular fund
-    if len(cells) >= 2:
-        record["unit_nav"] = _parse_num(cells[1])
-    if len(cells) >= 3:
-        record["accumulated_nav"] = _parse_num(cells[2])
-    if len(cells) >= 4:
-        record["daily_growth_rate"] = _parse_num(cells[3])
+    if is_money_market:
+        if len(cells) >= 2:
+            record["income_per_10k"] = _parse_num(cells[1])
+        if len(cells) >= 3:
+            record["annualized_7d"] = _parse_num(cells[2])
+    else:
+        if len(cells) >= 2:
+            record["unit_nav"] = _parse_num(cells[1])
+        if len(cells) >= 3:
+            record["accumulated_nav"] = _parse_num(cells[2])
+        if len(cells) >= 4:
+            record["daily_growth_rate"] = _parse_num(cells[3])
     return record
-
-
-def _parse_nav_pair(date: str, following: list[str]) -> dict[str, Any] | None:
-    record: dict[str, Any] = {"nav_date": date}
-    if len(following) >= 1:
-        val = _parse_num(following[0])
-        if val is not None:
-            record["unit_nav"] = val
-    if len(following) >= 2:
-        val = _parse_num(following[1])
-        if val is not None:
-            record["accumulated_nav"] = val
-    return record if len(record) > 1 else None
 
 
 def _parse_num(text: str) -> float | None:

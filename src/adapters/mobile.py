@@ -26,20 +26,28 @@ class MobilePageAdapter(BaseAdapter):
         params = {"code": code}
         raw_body = await self._client.get_text(MOBILE_URL, params=params)
 
-        # Save raw response
         store.save_raw({
-            "request_key": f"{code}_mobile",
             "fund_code": code,
-            "endpoint_name": "mobile_page",
-            "request_url": MOBILE_URL,
+            "endpoint": "mobile_page",
+            "source": "sina_mobile",
+            "url": MOBILE_URL,
             "http_status": 200,
-            "content_type": "text/html",
+            "page": 1,
             "response_body": raw_body,
         })
 
-        # Parse and store
         info = parse_fund_basic_info(raw_body, code)
-        info["source"] = "sina_mobile"
-        store.upsert_master([info])
-        writer.write_master(code, info)
-        return info
+
+        # Map to new schema
+        nav_type_map = {"货币型": "money_market", "债券型": "bond"}
+        basic_record = {
+            "fund_code": info["fund_code"],
+            "fund_name": info["fund_name"],
+            "fund_type": info["fund_type"],
+            "risk_level": info["risk_level"],
+            "nav_type": nav_type_map.get(info.get("fund_type", ""), "unit"),
+            "status": "active",
+        }
+        store.upsert_basic(basic_record)
+        writer.write_master(code, basic_record)
+        return basic_record

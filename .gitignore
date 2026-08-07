@@ -2,3 +2,18 @@ __pycache__/
 *.pyc
 data/
 .env
+.omo/
+
+# python build metadata
+*.egg-info/
+build/
+dist/
+
+# local agent/dev tooling
+.superpowers/
+.claude/
+
+# test/coverage
+.pytest_cache/
+.coverage
+htmlcov/

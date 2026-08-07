@@ -1,30 +1,25 @@
-# Task 1 Report: Project Scaffolding & Config
+# Task 1 Report: GH Pages Data Export Script
 
-## What was created
+**Status:** DONE
 
-| File | Path |
-|------|------|
-| pyproject.toml | `/workspace/data/xieming/other-codes/fund-analysis/pyproject.toml` |
-| config.yaml | `/workspace/data/xieming/other-codes/fund-analysis/config.yaml` |
-| .gitignore | `/workspace/data/xieming/other-codes/fund-analysis/.gitignore` |
-| src/__init__.py | `/workspace/data/xieming/other-codes/fund-analysis/src/__init__.py` |
-| tests/__init__.py | `/workspace/data/xieming/other-codes/fund-analysis/tests/__init__.py` |
+**Commit:** `10dcc37` — feat: add GH Pages data export script
 
-## Test results
+**File created:** `src/export_ghpages.py` (unchanged from spec)
 
-- `pip install -e .` — **Success**. All dependencies installed:
-  - httpx>=0.28 (0.28.1)
-  - beautifulsoup4>=4.12 (4.15.0)
-  - lxml>=5.0 (6.1.1)
-  - pyyaml>=6.0 (6.0.2)
-- `python3 -c "import httpx, bs4, lxml, yaml"` — **All imports OK**
-- `git init && git add -A && git commit` — **Success** (root commit `6b2879a`)
+**Verification output:**
+```
+stats.json — {"total_funds": 461, "funds_with_nav": 447, "total_nav_records": 4845, "total_return_records": 3729, "nav_date_range": {"min": "2006-06-09", "max": "2026-07-16"}, "return_date_range": {"min": "2006-06-16", "max": "2026-07-16"}, "by_category": {"bond": 124, "equity": 205, "mixed": 109, "money_market": 20, "unknown": 3}, "by_type": {"债券型": 124, "未知": 3, "混合型": 109, "股票型": 205, "货币型": 20}}
+funds.json — 461 funds
+fund_categories.json — 5 categories
+nav/ — 447 funds
+returns/ — 419 funds
+```
 
-## Deviations from plan
+**Output files verified:**
+- `ghpages/data/stats.json` (507 bytes)
+- `ghpages/data/funds.json` (131768 bytes, all 461 funds have status='active')
+- `ghpages/data/fund_categories.json` (340 bytes)
+- `ghpages/data/nav/` — 447 per-fund JSON files
+- `ghpages/data/returns/` — 419 per-fund JSON files
 
-1. **`build-backend`**: The brief specified `setuptools.backends._legacy:_Backend`, which does not exist in the installed setuptools version. Changed to `setuptools.build_meta`.
-2. **`requires-python`**: Brief specified `>=3.12`, but environment only has Python 3.10. Changed to `>=3.10` for compatibility.
-
-## Status: DONE_WITH_CONCERNS
-
-Two deviations from the exact brief were necessary (build backend and Python version). These are environment-driven and should not affect functionality. The project is fully scaffolded, dependencies installed, and committed.
+**Concerns:** None. Script ran clean, output matches expectations.

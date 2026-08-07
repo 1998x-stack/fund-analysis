@@ -3,10 +3,20 @@ from __future__ import annotations
 import asyncio
 import json
 import random
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import Any
 
 import httpx
+
+
+_USER_AGENTS = [
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:133.0) Gecko/20100101 Firefox/133.0",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0",
+]
 
 
 @dataclass(frozen=True)
@@ -21,7 +31,7 @@ class CrawlerConfig:
 
 
 class SinaFundClient:
-    """Async HTTPX client for Sina fund data, with rate limiting and retries."""
+    """Async HTTPX client for Sina fund data, with rate limiting, retries and UA rotation."""
 
     def __init__(self, config: CrawlerConfig | None = None) -> None:
         self._config = config or CrawlerConfig()
@@ -30,11 +40,7 @@ class SinaFundClient:
             timeout=httpx.Timeout(self._config.timeout_seconds),
             follow_redirects=True,
             headers={
-                "User-Agent": (
-                    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                    "AppleWebKit/537.36 (KHTML, like Gecko) "
-                    "Chrome/150.0.0.0 Safari/537.36"
-                ),
+                "User-Agent": self._pick_ua(),
                 "Accept": "application/json,text/plain,*/*",
                 "Accept-Language": "zh-CN,zh;q=0.9",
                 "Referer": "https://fund.sina.cn/",
@@ -42,6 +48,10 @@ class SinaFundClient:
         )
         self._consecutive_403s: int = 0
         self._domain_paused: bool = False
+
+    @staticmethod
+    def _pick_ua() -> str:
+        return random.choice(_USER_AGENTS)
 
     async def __aenter__(self) -> SinaFundClient:
         return self
@@ -118,6 +128,8 @@ class SinaFundClient:
 
                 delay = min(2**attempt, 30) + random.uniform(0, 1)
                 await asyncio.sleep(delay)
+
+                self._client.headers.update({"User-Agent": self._pick_ua()})
 
         raise RuntimeError("unreachable request state")
 

@@ -13,6 +13,10 @@ NAV_URL = "https://stocks.sina.cn/fund/his"
 class NavPageAdapter(BaseAdapter):
     """Fetches and stores historical NAV data from Sina NAV page."""
 
+    def __init__(self, client: Any, fund_type: str | None = None) -> None:
+        super().__init__(client)
+        self._fund_type = fund_type
+
     async def fetch_and_store(
         self,
         code: str,
@@ -23,16 +27,16 @@ class NavPageAdapter(BaseAdapter):
         raw_body = await self._client.get_text(NAV_URL, params=params)
 
         store.save_raw({
-            "request_key": f"{code}_nav",
             "fund_code": code,
-            "endpoint_name": "nav_page",
-            "request_url": NAV_URL,
+            "endpoint": "nav_page",
+            "source": "sina_nav",
+            "url": NAV_URL,
             "http_status": 200,
-            "content_type": "text/html",
+            "page": 1,
             "response_body": raw_body,
         })
 
-        records = parse_nav_page(raw_body)
+        records = parse_nav_page(raw_body, fund_type=self._fund_type)
         for rec in records:
             rec["fund_code"] = code
             rec["source"] = "sina_nav"
